@@ -1,0 +1,11 @@
+# Fabulous Plus Link (FabPL) - what a build or a run makes, never in the repository
+env/
+build/
+dist/
+tmp/
+__pycache__/
+*.pyc
+*.sock
+fabpl_log.txt
+fabpl_link_log.txt
+.DS_Store
